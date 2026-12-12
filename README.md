@@ -1,4 +1,13 @@
 # PearlDentCare — Dental Clinic Appointment & Simple Accounting Web App
+PearlDentCare is a lightweight dental clinic management system designed to simplify the day-to-day operations of small dental clinics. It provides an integrated platform for managing patients, appointments, dental treatments, and accounting.
+
+The application is designed for offline use on a single computer, making it suitable for small dental practices that do not require a cloud-based or multi-user system.
+
+PearlDentCare aims to help dental professionals reduce administrative work, organize clinic operations, and manage patient information efficiently through a simple and intuitive interface.
+
+The application will initially focus on essential clinic management features, with the flexibility to introduce additional functionality and enhancements based on the clinic's future requirements.
+
+This application is created using Antigravity based on PRD.
 
 Full-stack dental clinic management app built with **React (TypeScript + Vite)**, **ASP.NET Core 8 Web API**, and **PostgreSQL 16** (via Podman Compose).
 
