@@ -1,4 +1,4 @@
-# Product Requirements Document (PRD): DentaFlow — Dental Clinic Appointment & Simple Accounting Web App
+# Product Requirements Document (PRD): PearlDentCare — Dental Clinic Appointment & Simple Accounting Web App
 
 **Status:** Approved / Ready for Implementation  
 **Last Updated:** 2026-12-12  
@@ -15,7 +15,7 @@ Small-to-mid-sized dental clinics (2–5 doctors, single location) often rely on
 - Missed or forgotten fee entries after a consultation finishes.
 - End-of-day cash/digital reconciliation headaches and no visibility into unpaid patient dues or net clinic income.
 
-**DentaFlow** unifies the front-desk call-to-appointment workflow, the doctor's consultation-to-fee-entry workflow, and a simple clinic accounting ledger in one fast, role-aware web application.
+**PearlDentCare** unifies the front-desk call-to-appointment workflow, the doctor's consultation-to-fee-entry workflow, and a simple clinic accounting ledger in one fast, role-aware web application.
 
 ---
 
@@ -156,14 +156,14 @@ Small-to-mid-sized dental clinics (2–5 doctors, single location) often rely on
 ./
 ├── PRD.md
 ├── backend/
-│   ├── DentaFlow.Api/
+│   ├── PearlDentCare.Api/
 │   │   ├── Controllers/        # Doctors, Patients, Appointments, Payments, Expenses, Accounting, Settings
 │   │   ├── Data/               # AppDbContext, Migrations, SeedData
 │   │   ├── DTOs/               # Request/Response records
 │   │   ├── Models/             # Domain entities
 │   │   ├── Services/           # Scheduling conflict & accounting calculation logic
 │   │   └── Program.cs
-│   └── DentaFlow.Tests/        # Unit & integration tests
+│   └── PearlDentCare.Tests/        # Unit & integration tests
 └── frontend/
     ├── src/
     │   ├── api/                # Typed fetch/axios client

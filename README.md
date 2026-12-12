@@ -1,4 +1,4 @@
-# DentaFlow — Dental Clinic Appointment & Simple Accounting Web App
+# PearlDentCare — Dental Clinic Appointment & Simple Accounting Web App
 
 Full-stack dental clinic management app built with **React (TypeScript + Vite)**, **ASP.NET Core 8 Web API**, and **PostgreSQL 16** (via Podman Compose).
 
@@ -18,7 +18,7 @@ podman-compose up -d --build
 ```
 - API health check: `http://localhost:5080/health`
 - Swagger UI (Development): `http://localhost:5080/swagger`
-- PostgreSQL: `localhost:5432` (database `dentaflow`, user `dentaflow`)
+- PostgreSQL: `localhost:5432` (database `pearldentcare`, user `pearldentcare`)
 
 ### 2. Start React Frontend
 ```bash
@@ -30,5 +30,5 @@ Open `http://localhost:5173` in your browser.
 
 ### 3. Run Backend Tests
 ```bash
-podman run --rm -v ./backend:/src:Z -w /src/DentaFlow.Tests mcr.microsoft.com/dotnet/sdk:8.0 dotnet test
+podman run --rm -v ./backend:/src:Z -w /src/PearlDentCare.Tests mcr.microsoft.com/dotnet/sdk:8.0 dotnet test
 ```

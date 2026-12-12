@@ -1,4 +1,4 @@
-namespace DentaFlow.Api.Models;
+namespace PearlDentCare.Api.Models;
 
 public class Doctor
 {
@@ -151,7 +151,7 @@ public class Expense
 public class ClinicSettings
 {
     public int Id { get; set; }
-    public string ClinicName { get; set; } = "SmileCare Dental Clinic";
+    public string ClinicName { get; set; } = "PearlDentCare";
     public string Address { get; set; } = "12 MG Road, Bengaluru 560001";
     public string Phone { get; set; } = "+91 98765 00000";
     public string CurrencySymbol { get; set; } = "₹";

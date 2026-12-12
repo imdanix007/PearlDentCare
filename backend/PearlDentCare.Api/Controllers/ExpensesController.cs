@@ -1,11 +1,11 @@
-using DentaFlow.Api.Data;
-using DentaFlow.Api.DTOs;
-using DentaFlow.Api.Mappings;
-using DentaFlow.Api.Models;
+using PearlDentCare.Api.Data;
+using PearlDentCare.Api.DTOs;
+using PearlDentCare.Api.Mappings;
+using PearlDentCare.Api.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
-namespace DentaFlow.Api.Controllers;
+namespace PearlDentCare.Api.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]

@@ -1,7 +1,7 @@
-using DentaFlow.Api.DTOs;
-using DentaFlow.Api.Models;
+using PearlDentCare.Api.DTOs;
+using PearlDentCare.Api.Models;
 
-namespace DentaFlow.Api.Mappings;
+namespace PearlDentCare.Api.Mappings;
 
 public static class EntityMappers
 {

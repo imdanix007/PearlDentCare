@@ -1,11 +1,11 @@
-using DentaFlow.Api.Data;
-using DentaFlow.Api.DTOs;
-using DentaFlow.Api.Models;
-using DentaFlow.Api.Services;
+using PearlDentCare.Api.Data;
+using PearlDentCare.Api.DTOs;
+using PearlDentCare.Api.Models;
+using PearlDentCare.Api.Services;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
-namespace DentaFlow.Api.Controllers;
+namespace PearlDentCare.Api.Controllers;
 
 [ApiController]
 public class SettingsController(AppDbContext db) : ControllerBase

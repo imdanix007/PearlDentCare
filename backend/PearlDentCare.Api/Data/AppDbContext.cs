@@ -1,7 +1,7 @@
-using DentaFlow.Api.Models;
+using PearlDentCare.Api.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace DentaFlow.Api.Data;
+namespace PearlDentCare.Api.Data;
 
 public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(options)
 {

@@ -26,7 +26,7 @@ interface ClinicContextValue {
 }
 
 const defaultSettings: ClinicSettings = {
-  clinicName: 'SmileCare Dental Clinic',
+  clinicName: 'PearlDentCare',
   address: '',
   phone: '',
   currencySymbol: '₹',

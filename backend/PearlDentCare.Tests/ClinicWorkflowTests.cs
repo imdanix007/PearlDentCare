@@ -1,13 +1,13 @@
-using DentaFlow.Api.Controllers;
-using DentaFlow.Api.Data;
-using DentaFlow.Api.DTOs;
-using DentaFlow.Api.Models;
-using DentaFlow.Api.Services;
+using PearlDentCare.Api.Controllers;
+using PearlDentCare.Api.Data;
+using PearlDentCare.Api.DTOs;
+using PearlDentCare.Api.Models;
+using PearlDentCare.Api.Services;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Xunit;
 
-namespace DentaFlow.Tests;
+namespace PearlDentCare.Tests;
 
 public class ClinicWorkflowTests
 {

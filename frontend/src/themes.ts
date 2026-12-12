@@ -52,4 +52,4 @@ export const CLINIC_THEMES: ThemeDefinition[] = [
 ];
 
 export const DEFAULT_THEME_ID: ThemeId = 'clinical-teal';
-export const THEME_STORAGE_KEY = 'dentaflow_theme';
+export const THEME_STORAGE_KEY = 'pearldentcare_theme';

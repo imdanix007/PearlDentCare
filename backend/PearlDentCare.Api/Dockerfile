@@ -1,7 +1,7 @@
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
 WORKDIR /src
 
-COPY DentaFlow.Api.csproj ./
+COPY PearlDentCare.Api.csproj ./
 RUN dotnet restore
 
 COPY . ./
@@ -13,4 +13,4 @@ EXPOSE 8080
 ENV ASPNETCORE_URLS=http://+:8080
 
 COPY --from=build /app/publish ./
-ENTRYPOINT ["dotnet", "DentaFlow.Api.dll"]
+ENTRYPOINT ["dotnet", "PearlDentCare.Api.dll"]

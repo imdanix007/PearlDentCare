@@ -1,8 +1,8 @@
 using System.Security.Cryptography;
 using System.Text;
-using DentaFlow.Api.Models;
+using PearlDentCare.Api.Models;
 
-namespace DentaFlow.Api.Services;
+namespace PearlDentCare.Api.Services;
 
 public static class ClinicHelpers
 {
@@ -32,7 +32,7 @@ public static class ClinicHelpers
             return null;
         }
 
-        var bytes = SHA256.HashData(Encoding.UTF8.GetBytes($"dentaflow:{pin.Trim()}"));
+        var bytes = SHA256.HashData(Encoding.UTF8.GetBytes($"pearldentcare:{pin.Trim()}"));
         return Convert.ToHexString(bytes);
     }
 

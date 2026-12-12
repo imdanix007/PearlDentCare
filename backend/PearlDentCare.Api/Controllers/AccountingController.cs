@@ -1,11 +1,11 @@
 using System.Text;
-using DentaFlow.Api.Data;
-using DentaFlow.Api.DTOs;
-using DentaFlow.Api.Services;
+using PearlDentCare.Api.Data;
+using PearlDentCare.Api.DTOs;
+using PearlDentCare.Api.Services;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
-namespace DentaFlow.Api.Controllers;
+namespace PearlDentCare.Api.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]
@@ -80,6 +80,6 @@ public class AccountingController(AccountingService accountingService, AppDbCont
         }
 
         var bytes = Encoding.UTF8.GetBytes(sb.ToString());
-        return File(bytes, "text/csv", $"dentaflow-ledger-{fromDate:yyyyMMdd}-{toDate:yyyyMMdd}.csv");
+        return File(bytes, "text/csv", $"pearldentcare-ledger-{fromDate:yyyyMMdd}-{toDate:yyyyMMdd}.csv");
     }
 }

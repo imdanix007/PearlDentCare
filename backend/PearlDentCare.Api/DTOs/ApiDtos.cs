@@ -1,6 +1,6 @@
-using DentaFlow.Api.Models;
+using PearlDentCare.Api.Models;
 
-namespace DentaFlow.Api.DTOs;
+namespace PearlDentCare.Api.DTOs;
 
 public record DoctorDto(
     int Id,

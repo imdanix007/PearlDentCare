@@ -1,8 +1,8 @@
-using DentaFlow.Api.Data;
-using DentaFlow.Api.Models;
+using PearlDentCare.Api.Data;
+using PearlDentCare.Api.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace DentaFlow.Api.Services;
+namespace PearlDentCare.Api.Services;
 
 public class SchedulingService(AppDbContext db)
 {

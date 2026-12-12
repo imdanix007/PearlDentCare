@@ -1,8 +1,8 @@
-using DentaFlow.Api.Models;
-using DentaFlow.Api.Services;
+using PearlDentCare.Api.Models;
+using PearlDentCare.Api.Services;
 using Microsoft.EntityFrameworkCore;
 
-namespace DentaFlow.Api.Data;
+namespace PearlDentCare.Api.Data;
 
 public static class SeedData
 {
@@ -12,7 +12,7 @@ public static class SeedData
         {
             db.ClinicSettings.Add(new ClinicSettings
             {
-                ClinicName = "SmileCare Dental Clinic",
+                ClinicName = "PearlDentCare",
                 Address = "42 Residency Road, Bengaluru 560025",
                 Phone = "+91 80 4123 8900",
                 CurrencySymbol = "₹",

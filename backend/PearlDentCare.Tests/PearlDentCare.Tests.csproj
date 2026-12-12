@@ -18,7 +18,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\DentaFlow.Api\DentaFlow.Api.csproj" />
+    <ProjectReference Include="..\PearlDentCare.Api\PearlDentCare.Api.csproj" />
   </ItemGroup>
 
 </Project>

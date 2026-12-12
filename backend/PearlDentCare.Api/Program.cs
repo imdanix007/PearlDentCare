@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
-using DentaFlow.Api.Data;
-using DentaFlow.Api.Services;
+using PearlDentCare.Api.Data;
+using PearlDentCare.Api.Services;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -15,7 +15,7 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
-    ?? "Host=localhost;Port=5432;Database=dentaflow;Username=dentaflow;Password=dentaflow_dev";
+    ?? "Host=localhost;Port=5432;Database=pearldentcare;Username=pearldentcare;Password=pearldentcare_dev";
 
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseNpgsql(connectionString));

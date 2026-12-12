@@ -1,4 +1,4 @@
-namespace DentaFlow.Api.Models;
+namespace PearlDentCare.Api.Models;
 
 public enum AppointmentStatus
 {
