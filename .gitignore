@@ -1,0 +1,23 @@
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.tsbuildinfo
+*.local
+
+# .NET / Backend
+**/bin/
+**/obj/
+*.user
+*.suo
+.vs/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

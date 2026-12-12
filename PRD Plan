@@ -1,0 +1,6 @@
+I recommend going step by step in 4 focused milestones — it keeps each layer easy to verify, catches database/API issues early, and gives you working checkpoints along the way:
+
+Step 1 — Podman, PostgreSQL & ASP.NET Core Backend: Set up compose.yaml (PostgreSQL + ASP.NET Core API), EF Core schema & migrations, default ₹ seed data (3 doctors, dental procedures, sample patients/appointments/expenses), REST API endpoints, and backend unit/integration checks.
+Step 2 — React Frontend & Core Clinical Workflows: Build the Role Switcher (Receptionist / Doctor / Admin + optional PIN), Receptionist Call-to-Book & Schedule Timeline, Doctor Queue + Consultation Completion & Fee Entry (₹), and shared Patient Procedure Plans + Next-Visit Scheduling.
+Step 3 — Simple Accounting, Receipts & Settings: Build the Accounting Dashboard (Cash/Card/UPI split, Doctor revenue breakdown, Outstanding Dues collection, Expenses tracker, CSV export), Printable Receipts & EOD Closing Sheet, and Clinic Settings.
+Step 4 — Full-Stack Integration & Browser Verification: Run the full stack via Podman + Vite and verify the complete Receptionist → Doctor → Accounting & Procedure Plan flows end-to-end in the browser.

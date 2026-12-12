@@ -1,0 +1,34 @@
+services:
+  postgres:
+    image: docker.io/library/postgres:16-alpine
+    container_name: dentaflow-postgres
+    environment:
+      POSTGRES_DB: dentaflow
+      POSTGRES_USER: dentaflow
+      POSTGRES_PASSWORD: dentaflow_dev
+    ports:
+      - "5432:5432"
+    volumes:
+      - dentaflow_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dentaflow -d dentaflow"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: ./backend/DentaFlow.Api
+      dockerfile: Dockerfile
+    container_name: dentaflow-api
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__DefaultConnection: Host=postgres;Port=5432;Database=dentaflow;Username=dentaflow;Password=dentaflow_dev
+    ports:
+      - "5080:8080"
+
+volumes:
+  dentaflow_pgdata:
